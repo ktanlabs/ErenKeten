@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="100" viewBox="0 0 1200 100">
+<defs><linearGradient id="g"><stop stop-color="#79C9FF" stop-opacity="0"/><stop offset=".5" stop-color="#79C9FF"/><stop offset="1" stop-color="#79C9FF" stop-opacity="0"/></linearGradient></defs>
+<path d="M0 50H1200" stroke="url(#g)" stroke-width="1"/>
+<path d="M560 50h80" stroke="#79C9FF" stroke-width="2" stroke-linecap="round">
+<animate attributeName="stroke-dasharray" values="0 80;80 0;0 80" dur="7s" repeatCount="indefinite"/>
+</path></svg>
