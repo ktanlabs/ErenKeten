@@ -1,178 +1,165 @@
-KTAN LABS
-
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=180&section=header&text=KTAN%20LABS&fontSize=58&fontColor=ffffff&fontAlignY=43&desc=Engineering%20Ideas.%20Building%20Tomorrow.&descSize=16&descColor=8b949e&descAlignY=68" width="100%" />
 
-Engineering Ideas. Building Tomorrow.
+<img src="assets/ktan-labs-logo.png" width="116" alt="Ktan Labs geometric mark" />
 
-An independent technology and research company focused on creating meaningful digital experiences, developing software, and exploring new possibilities through engineering.
+<br/><br/>
+
+<img src="assets/hero.svg" width="100%" alt="Ktan Labs — Ideas into engineered reality. Software, games, digital products and research." />
+
+<br/>
+
+[**Overview**](#overview) &nbsp;&nbsp; / &nbsp;&nbsp; [**Capabilities**](#capabilities) &nbsp;&nbsp; / &nbsp;&nbsp; [**Method**](#method) &nbsp;&nbsp; / &nbsp;&nbsp; [**Work**](#work) &nbsp;&nbsp; / &nbsp;&nbsp; [**Contact**](#contact)
 
 </div>
 
-⸻
+---
 
-About Us
+<a id="overview"></a>
 
-Ktan Labs is a technology-driven company working at the intersection of software engineering, interactive experiences, digital products, and research.
+## Overview
 
-We believe that technology should be more than just functional. It should solve problems, challenge conventional thinking, and create opportunities that did not exist before.
+Ktan Labs is an independent technology company working across software development, game creation, web technologies, and research.
 
-From developing games and building modern websites to conducting technical research and exploring emerging technologies, we approach every project with curiosity, precision, and a commitment to quality.
+We take ideas from early investigation to working systems. Our work combines technical exploration with deliberate design and implementation — whether the outcome is an interactive experience, a digital product, or a research-driven prototype.
 
-Our goal is simple:
+Our focus is not on adopting technology for its own sake. It is on understanding the problem, choosing an appropriate approach, and delivering work with a clear purpose.
 
-Explore possibilities. Engineer solutions. Build what comes next.
+---
 
-What We Do
+<a id="capabilities"></a>
+
+## Capabilities
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-🎮 Game Development
+<img src="assets/games.svg" width="38" alt="" />
 
-We design and develop interactive experiences with attention to gameplay systems, mechanics, architecture, user experience, and visual identity.
+### Game Development
 
-* Game systems and mechanics
-* Interactive simulations
-* Gameplay programming
-* UI/UX design
-* Game architecture
+Interactive products shaped by considered mechanics, coherent systems, and intentional player experiences.
 
 </td>
 <td width="50%" valign="top">
 
-🌐 Web Development
+<img src="assets/web.svg" width="38" alt="" />
 
-We build modern digital products and websites with a focus on performance, accessibility, scalability, and thoughtful design.
+### Web & Digital Products
 
-* Full-stack development
-* Web applications
-* Modern interfaces
-* Backend architecture
-* Responsive experiences
+Websites and applications designed around clarity, accessibility, performance, and maintainable implementation.
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-🔬 Research & Development
+<img src="assets/research.svg" width="38" alt="" />
 
-We investigate complex problems, explore emerging technologies, and experiment with new approaches to engineering.
+### Research & Development
 
-* Technical research
-* Experimental projects
-* System analysis
-* Prototyping
-* Technology exploration
+Technical investigation, experimentation, prototyping, and the evaluation of emerging ideas.
 
 </td>
 <td width="50%" valign="top">
 
-⚙️ Software Engineering
+<img src="assets/engineering.svg" width="38" alt="" />
 
-We develop software solutions through systematic thinking, structured engineering, and continuous improvement.
+### Software Engineering
 
-* Software architecture
-* Automation
-* Algorithms and data structures
-* System optimization
-* Technical problem-solving
+Structured problem-solving, system design, implementation, testing, and continuous refinement.
 
 </td>
 </tr>
 </table>
 
-Our Approach
+---
 
-We don’t believe in building things simply for the sake of building them.
+<a id="method"></a>
 
-Every project should have a purpose, a clear direction, and a reason to exist.
+## How We Work
 
-Our engineering philosophy is built around five principles:
+We use a deliberate process that keeps the problem, the implementation, and the outcome connected.
 
-Principle	What it means
-Curiosity	Questioning assumptions and exploring new ideas.
-Precision	Paying attention to details and technical quality.
-Innovation	Looking beyond conventional solutions.
-Experimentation	Testing ideas, learning, and improving continuously.
-Impact	Creating work that has real value.
+<table>
+<tr>
+<td width="25%" valign="top">
 
-Technology & Tools
+**01 — Investigate**
 
-Our technology stack evolves according to the requirements of each project.
+Define the problem, establish context, and identify constraints.
 
-<div align="center">
+</td>
+<td width="25%" valign="top">
 
-Languages & Development
+**02 — Design**
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cs,cpp,java&theme=dark" />
+Evaluate possible approaches and define the system before implementation.
 
-Frameworks & Platforms
+</td>
+<td width="25%" valign="top">
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,dotnet,unity,unreal&theme=dark" />
+**03 — Build**
 
-Infrastructure & Tools
+Develop, integrate, and test the solution in focused iterations.
 
-<img src="https://skillicons.dev/icons?i=git,github,docker,linux,figma,vscode,vercel&theme=dark" />
-</div>
+</td>
+<td width="25%" valign="top">
 
-Projects & Exploration
+**04 — Refine**
 
-Our repositories represent different areas of development, experimentation, and research.
+Review the result, address weaknesses, and improve its reliability.
 
-We work on projects that range from independent software products to complex technical experiments.
+</td>
+</tr>
+</table>
 
-Explore our repositories:
+### Engineering principles
 
-* 🎮 Game development and interactive systems
-* 🌐 Websites and web applications
-* 🧪 Research and experimental projects
-* ⚙️ Software tools and engineering solutions
-* 💡 Concepts, prototypes, and new ideas
+- **Clarity over complexity** — prefer solutions that are understandable and maintainable.
+- **Evidence over assumption** — investigate, test, and validate important decisions.
+- **Purpose over novelty** — use tools and technologies where they provide meaningful value.
+- **Quality as a process** — treat review and refinement as part of development, not as final steps.
 
-Browse all repositories →
+---
 
-Development Philosophy
+<a id="work"></a>
 
-Think deeply.
-Question everything.
-Research thoroughly.
-Design carefully.
-Build systematically.
-Test relentlessly.
-Improve continuously.
+## Selected Work
 
-We value the process as much as the result. Good engineering requires more than writing code; it requires understanding the problem, evaluating alternatives, and making deliberate decisions.
+Our repositories document products, experiments, and ongoing technical work.
 
-What’s Next?
+Projects should be evaluated by what they do, the problems they address, and the engineering behind them.
 
-Technology never stands still, and neither do we.
+**Explore the organization:**  
+[Browse repositories →](https://github.com/YOUR-GITHUB-ORG?tab=repositories)
 
-Ktan Labs aims to continuously expand its capabilities, explore new disciplines, and develop increasingly ambitious projects.
+> Replace `YOUR-GITHUB-ORG` with the exact GitHub organization handle. Add three to four project links here when the repositories are ready to be featured.
 
-We are interested in the intersection of:
+---
 
-* Artificial Intelligence
-* Advanced Software Systems
-* Interactive Technologies
-* Scientific Research
-* Digital Innovation
-* Future Technologies
+## Technology
 
-The possibilities are worth exploring.
+We choose the stack to fit the project rather than forcing every project into the same set of tools.
 
-⸻
+The technologies used across our work are documented in the relevant repositories, alongside implementation details and setup instructions.
+
+---
+
+<a id="contact"></a>
+
+## Contact & Collaboration
+
+We are open to thoughtful technical conversations, research exchange, and collaborations where there is a clear problem to solve and a meaningful outcome to pursue.
 
 <div align="center">
 
-KTAN LABS
+[**GitHub organization**](https://github.com/YOUR-GITHUB-ORG)
 
-Independent Thinking. Purposeful Engineering. Continuous Innovation.
+<img src="assets/footer-line.svg" width="100%" alt="" />
 
-GitHub
+**KTAN LABS**
 
-© Ktan Labs. All rights reserved.
+<sub>Independent thinking. Purposeful engineering.</sub>
 
 </div>
